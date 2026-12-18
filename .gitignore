@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.log
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+.vs/
+.vscode/
+Debug/
+Release/
+build/
