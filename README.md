@@ -55,9 +55,3 @@ to debug, maintain, and modify as requirements change.
 - Project-One-Runtime-Analysis.docx
 - ProjectTwo.cpp
 - README.md
-
-## AI Acknowledgment
-
-OpenAI ChatGPT was used to assist with drafting and
-organizing the written reflection and preparing the
-GitHub portfolio submission workflow.
